@@ -187,6 +187,7 @@ app.put('/users/:id', requireLogin, async (req, res) => {
       interests: Array.isArray(interests) ? interests : [],
     })
     .eq('id', req.params.id)
+    .eq('auth_user_id', req.loggedInUser.id)
     .select()
     .maybeSingle()
   if (error) {
@@ -198,11 +199,12 @@ app.put('/users/:id', requireLogin, async (req, res) => {
   }
   res.json(formatUser(data))
 })
-app.delete('/users/:id', async (req, res) => {
+app.delete('/users/:id', requireLogin, async (req, res) => {
   const { data, error } = await supabase
     .from('users')
     .delete()
     .eq('id', req.params.id)
+    .eq('auth_user_id', req.loggedInUser.id)
     .select('id')
     .maybeSingle()
   if (error) {
