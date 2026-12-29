@@ -1,7 +1,7 @@
 {
-  "name": "orbit-users-api",
+  "name": "sidewalk-users-api",
   "version": "1.0.0",
-  "description": "A small Express API for the Orbit DISC project",
+  "description": "A small Express API for the Sidewalk DISC project",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

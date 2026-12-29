@@ -36,7 +36,7 @@ async function requireLogin(req, res, next) {
   next()
 }
 app.get('/', (req, res) => {
-  res.json({ message: 'Orbit users API is running.' })
+  res.json({ message: 'Sidewalk users API is running.' })
 })
 app.get('/users/profiles', requireLogin, async (req, res) => {
   const { data: users, error: usersError } = await supabase
@@ -220,5 +220,5 @@ app.use((req, res) => {
   res.status(404).json({ error: 'Route not found.' })
 })
 app.listen(port, '0.0.0.0', () => {
-  console.log(`Orbit users API listening on port ${port}`)
+  console.log(`Sidewalk users API listening on port ${port}`)
 })

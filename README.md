@@ -1,6 +1,6 @@
-# Orbit Users API
+# Sidewalk Users API
 
-This is the backend for my Orbit project. Orbit is a social connections website where Northwestern students can create profiles and find other students with similar interests.
+This is the backend for my Sidewalk project. Sidewalk is a social connections website where Northwestern students can create profiles and find other students with similar interests.
 
 The backend uses Node, Express, PostgreSQL, and Supabase. The API routes use Supabase to read and change the user data.
 
